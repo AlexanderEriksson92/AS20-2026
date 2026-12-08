@@ -1,15 +1,15 @@
-# Systeminfo - Bash-skript
+# Systeminfo – Bash-skript
 
-Ett Bash-skript for Linux som samlar in systeminformation direkt i terminalen.
+Ett Bash-skript för Linux som samlar in systeminformation direkt i terminalen.
 
-## Vad skriptet gor
-Hamtar info om anvandare, system, hardvara, natverk och aktiva processer. Sparar senaste korningen i outdata.txt.
+## Vad skriptet gör
+Hämtar info om användare, system, hårdvara, nätverk och aktiva processer. Sparar senaste körningen i outdata.txt.
 
-## Korning
+## Körning
 ```bash
 chmod +x script.sh
 ./script.sh
 ```
 
-## Skarmdump
-\![Systeminfo](dump.png)
+## Skärmdump
+![Systeminfo](dump.png)
