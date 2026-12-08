@@ -1,0 +1,213 @@
+=================================
+   SYSTEMINFO - LINUX
+=================================
+
+[+] ANVÄNDARINFORMATION
+Aktuell användare: 
+kali
+
+[+] --- Användare med aktivt shell --- 
+root:x:0:0:root:/root:/usr/bin/zsh
+postgres:x:115:115:PostgreSQL administrator:/var/lib/postgresql:/bin/bash
+kali:x:1000:1000::/home/kali:/usr/bin/zsh
+
+[+] SYSTEMINFORMATION
+Linux kali 7.1.5+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 7.1.5-1kali1 (2026-07-29) x86_64 GNU/Linux
+
+[+] HÅRDVARA
+CPU: AMD Ryzen 5 5500U with Radeon Graphics
+RAM: 862Mi använt av totalt 1.9Gi
+
+[+] NÄTVERK
+Nätverksinterace och IP-adresser: 
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:5a:87:bc brd ff:ff:ff:ff:ff:ff
+    inet 10.0.2.15/24 brd 10.0.2.255 scope global dynamic noprefixroute eth0
+       valid_lft 84639sec preferred_lft 84639sec
+    inet6 fd17:625c:f037:2:a4d7:9dd4:42be:1402/64 scope global dynamic noprefixroute 
+       valid_lft 86033sec preferred_lft 14033sec
+    inet6 fe80::4e0e:48ab:2b6a:72b3/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+
+Routingtabell: 
+default via 10.0.2.2 dev eth0 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev eth0 proto kernel scope link src 10.0.2.15 metric 100 
+
+[+] AKTIVA PROCESSER
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.8  27584 16752 ?        Ss   16:08   0:01 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    16:08   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    16:08   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/0:0H-kblockd]
+root          12  0.0  0.0      0     0 ?        I    16:08   0:00 [kworker/u8:0-events_unbound]
+root          13  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-mm_percpu_wq]
+root          14  0.0  0.0      0     0 ?        S    16:08   0:00 [ksoftirqd/0]
+root          15  0.0  0.0      0     0 ?        I    16:08   0:00 [rcu_preempt]
+root          16  0.0  0.0      0     0 ?        S    16:08   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          17  0.0  0.0      0     0 ?        S    16:08   0:00 [rcu_exp_gp_kthread_worker]
+root          18  0.0  0.0      0     0 ?        S    16:08   0:00 [migration/0]
+root          19  0.0  0.0      0     0 ?        S    16:08   0:00 [kprobe-optimizer]
+root          20  0.0  0.0      0     0 ?        S    16:08   0:00 [idle_inject/0]
+root          21  0.0  0.0      0     0 ?        S    16:08   0:00 [cpuhp/0]
+root          22  0.0  0.0      0     0 ?        S    16:08   0:00 [cpuhp/1]
+root          23  0.0  0.0      0     0 ?        S    16:08   0:00 [idle_inject/1]
+root          24  0.0  0.0      0     0 ?        S    16:08   0:00 [migration/1]
+root          25  0.0  0.0      0     0 ?        S    16:08   0:00 [ksoftirqd/1]
+root          26  0.0  0.0      0     0 ?        I    16:08   0:00 [kworker/1:0-cgroup_free]
+root          29  0.0  0.0      0     0 ?        I    16:08   0:01 [kworker/u8:1-ipv6_addrconf]
+root          30  0.0  0.0      0     0 ?        S    16:08   0:00 [kdevtmpfs]
+root          31  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-inet_frag_wq]
+root          32  0.0  0.0      0     0 ?        I    16:08   0:00 [rcu_tasks_kthread]
+root          33  0.0  0.0      0     0 ?        I    16:08   0:00 [rcu_tasks_rude_kthread]
+root          34  0.0  0.0      0     0 ?        S    16:08   0:00 [kauditd]
+root          35  0.0  0.0      0     0 ?        S    16:08   0:00 [khungtaskd]
+root          36  0.0  0.0      0     0 ?        S    16:08   0:00 [oom_reaper]
+root          37  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-writeback]
+root          38  0.0  0.0      0     0 ?        S    16:08   0:00 [kcompactd0]
+root          39  0.0  0.0      0     0 ?        SN   16:08   0:00 [ksmd]
+root          40  0.0  0.0      0     0 ?        SN   16:08   0:01 [khugepaged]
+root          41  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-kblockd]
+root          42  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-blkcg_punt_bio]
+root          43  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-kintegrityd]
+root          44  0.0  0.0      0     0 ?        S    16:08   0:00 [irq/9-acpi]
+root          47  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-tpm_dev_wq]
+root          48  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-edac-poller]
+root          49  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-devfreq_wq]
+root          50  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-quota_events_unbound]
+root          51  0.0  0.0      0     0 ?        S    16:08   0:00 [kswapd0]
+root          52  0.0  0.0      0     0 ?        I    16:08   0:00 [kdamond.0]
+root          54  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-kthrotld]
+root          55  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-acpi_thermal_pm]
+root          56  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-mld]
+root          58  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-ipv6_addrconf]
+root          59  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-kstrp]
+root          62  0.0  0.0      0     0 ?        I    16:08   0:00 [kworker/u8:3-flush-8:0]
+root          64  0.0  0.0      0     0 ?        I    16:08   0:00 [kworker/0:2-ata_sff]
+root          69  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/u9:0-ttm]
+root         160  0.0  0.0      0     0 ?        I    16:08   0:00 [kworker/1:3-events]
+root         161  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-ata_sff]
+root         162  0.0  0.0      0     0 ?        S    16:08   0:00 [scsi_eh_0]
+root         163  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-scsi_tmf_0]
+root         164  0.0  0.0      0     0 ?        S    16:08   0:00 [scsi_eh_1]
+root         165  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-scsi_tmf_1]
+root         166  0.0  0.0      0     0 ?        S    16:08   0:00 [scsi_eh_2]
+root         167  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-scsi_tmf_2]
+root         170  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/1:1H-kblockd]
+root         171  0.0  0.0      0     0 ?        S    16:08   0:00 [irq/18-vmwgfx]
+root         172  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-ttm]
+root         175  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/1:2H-kblockd]
+root         176  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/0:1H-kblockd]
+root         209  0.0  0.0      0     0 ?        S    16:08   0:00 [jbd2/sda1-8]
+root         210  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-ext4-rsv-conversion]
+root         270  0.0  1.1  52380 23164 ?        Ss   16:08   0:00 /usr/lib/systemd/systemd-journald
+root         307  0.0  0.6  42392 13804 ?        Ss   16:08   0:00 /usr/lib/systemd/systemd-udevd
+root         314  0.0  0.2   9836  4844 ?        Ss   16:08   0:00 /usr/lib/systemd/systemd-userdbd
+root         318  0.0  0.0      0     0 ?        S    16:08   0:00 [psimon]
+root         319  0.0  0.0      0     0 ?        S    16:08   0:00 [psimon]
+root         424  0.0  0.2   8392  5328 ?        Ss   16:08   0:00 /usr/sbin/haveged --Foreground --verbose=1
+root         467  0.0  0.3 309584  7820 ?        Ssl  16:08   0:00 /usr/libexec/accounts-daemon
+message+     468  0.0  0.3  10564  7584 ?        Ss   16:08   0:01 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+polkitd      469  0.0  0.5 383228 10792 ?        Ssl  16:08   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root         471  0.0  0.3  11988  7988 ?        Ss   16:08   0:00 /usr/lib/systemd/systemd-logind
+root         479  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-rpciod]
+root         480  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/R-xprtiod]
+root         483  0.0  0.1   6920  3016 ?        Ss   16:08   0:00 /usr/sbin/cron -f
+root         497  0.0  1.0 338232 20604 ?        Ssl  16:08   0:00 /usr/sbin/NetworkManager --no-daemon
+root         519  0.0  0.6 391904 13308 ?        Ssl  16:08   0:00 /usr/sbin/ModemManager
+root         537  0.0  0.1 352956  2852 ?        Sl   16:08   0:00 /usr/bin/VBoxDRMClient
+root         539  0.0  0.1 292064  3632 ?        Sl   16:08   0:00 /usr/sbin/VBoxService
+root         574  0.0  0.4 382868  8212 ?        SLsl 16:08   0:00 /usr/sbin/lightdm
+root         584  0.0  0.0      0     0 ?        I<   16:08   0:00 [kworker/u9:2-ttm]
+root         586  0.0  0.1   8512  2892 tty1     Ss+  16:08   0:00 /usr/sbin/agetty --noreset --noclear - linux
+root         587  1.6  9.5 788616 191548 tty7    Ssl+ 16:08   0:29 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root         619  0.0  0.0      0     0 ?        S    16:08   0:00 [psimon]
+rtkit        647  0.0  0.1  21832  3352 ?        SNsl 16:08   0:00 /usr/libexec/rtkit-daemon
+root         784  0.0  0.5 173436 10908 ?        Sl   16:08   0:00 lightdm --session-child 13 24
+kali         808  0.0  0.6  19460 12944 ?        Ss   16:08   0:00 /usr/lib/systemd/systemd --user
+kali         811  0.0  0.1  19224  3648 ?        S    16:08   0:00 (sd-pam)
+kali         833  0.0  0.3   9424  6148 ?        Ss   16:08   0:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+kali         834  0.0  0.5 103016 11612 ?        S<sl 16:08   0:00 /usr/bin/pipewire
+kali         836  0.0  0.5 184108 10792 ?        SLsl 16:08   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+kali         837  0.0  0.1   7608  3952 ?        Ss   16:08   0:00 /usr/bin/mpris-proxy
+kali         838  0.0  1.1 646828 23188 ?        S<sl 16:08   0:00 /usr/bin/wireplumber
+kali         839  0.0  0.2  85080  5640 ?        Ssl  16:08   0:00 /usr/bin/pipewire -c filter-chain.conf
+kali         840  0.0  0.4  99932  9136 ?        S<sl 16:08   0:00 /usr/bin/pipewire-pulse
+kali         846  0.0  2.1 766216 42696 ?        Ssl  16:08   0:00 xfce4-session
+kali         928  0.0  0.0  16820  1956 ?        S    16:08   0:00 /usr/bin/VBoxClient --clipboard
+kali         929  0.0  0.2 215644  4544 ?        Sl   16:08   0:00 /usr/bin/VBoxClient --clipboard
+kali         935  0.0  0.0  16820  1800 ?        S    16:08   0:00 /usr/bin/VBoxClient --seamless
+kali         937  0.0  0.1 214976  3448 ?        Sl   16:08   0:01 /usr/bin/VBoxClient --seamless
+kali         943  0.0  0.0  16820  1896 ?        S    16:08   0:00 /usr/bin/VBoxClient --draganddrop
+kali         944  0.1  0.1 215492  3436 ?        Sl   16:08   0:01 /usr/bin/VBoxClient --draganddrop
+kali         959  0.0  0.0  16820  1796 ?        S    16:08   0:00 /usr/bin/VBoxClient --vmsvga-session
+kali         961  0.0  0.1 215164  3644 ?        Sl   16:08   0:00 /usr/bin/VBoxClient --vmsvga-session
+kali         978  0.0  0.4 382424  8816 ?        Ssl  16:08   0:00 /usr/libexec/at-spi-bus-launcher
+kali         982  0.0  0.4 314816  8820 ?        Ssl  16:08   0:00 /usr/libexec/gvfsd
+kali         988  0.0  0.3 326460  7988 ?        Sl   16:08   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+kali         998  0.0  0.2   8964  5296 ?        S    16:08   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 12 --address=unix:path=/run/user/1000/at-spi/bus_0
+kali        1009  0.0  0.4 169552  8260 ?        Sl   16:08   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+kali        1017  0.0  0.0  11020  1968 ?        Ss   16:08   0:00 /usr/bin/ssh-agent -s
+kali        1026  0.0  0.1 155640  3960 ?        SLsl 16:08   0:00 /usr/bin/gpg-agent --supervised
+kali        1029  0.2  6.9 1389520 141084 ?      Sl   16:08   0:05 xfwm4
+kali        1054  0.0  1.4 353888 28620 ?        Sl   16:08   0:00 xfsettingsd
+kali        1060  0.0  0.3 166956  6748 ?        Ssl  16:08   0:00 /usr/libexec/dconf-service
+kali        1062  0.0  2.8 1125584 58012 ?       Sl   16:08   0:01 xfce4-panel
+kali        1071  0.0  1.3 499484 28056 ?        Sl   16:08   0:00 Thunar --daemon
+kali        1079  0.0  3.1 1112940 64240 ?       Sl   16:08   0:01 xfdesktop
+kali        1080  0.0  2.1 981836 43820 ?        Sl   16:08   0:00 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libwhiskermenu.so 1 23068679 whiskermenu Whisker Menu Show a menu to easily access installed applications
+kali        1105  0.0  0.3 170596  7356 ?        Ssl  16:08   0:00 /usr/libexec/gvfsd-metadata
+kali        1124  0.2  2.4 302080 49904 ?        Rl   16:08   0:04 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libcpugraph.so 13 23068684 cpugraph CPU Graph Graphical representation of the CPU load
+kali        1125  0.0  1.4 565032 28820 ?        Sl   16:08   0:00 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libsystray.so 14 23068685 systray Status Tray Plugin Provides status notifier items (application indicators) and legacy systray items
+kali        1126  0.2  1.5 278204 30944 ?        Sl   16:08   0:04 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libgenmon.so 15 23068686 genmon Generic Monitor Show output of a command.
+kali        1127  0.0  1.9 829396 40292 ?        Sl   16:08   0:00 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libpulseaudio-plugin.so 16 23068687 pulseaudio PulseAudio Plugin Adjust the audio volume of the PulseAudio sound system
+kali        1128  0.0  1.8 893932 38256 ?        Sl   16:08   0:00 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libnotification-plugin.so 17 23068688 notification-plugin Notification Plugin Notification plugin for the Xfce panel
+kali        1129  0.0  1.9 889960 38448 ?        Sl   16:08   0:01 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libxfce4powermanager.so 18 23068689 power-manager-plugin Power Manager Plugin Display the battery levels of your devices and control the brightness of your display
+kali        1139  0.0  1.9 894216 38620 ?        Sl   16:08   0:00 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libactions.so 22 23068690 actions Action Buttons Log out, lock or other system actions
+root        1209  0.0  0.5 319684 11156 ?        Ssl  16:08   0:01 /usr/libexec/upowerd
+kali        1222  0.0  1.1 487140 23208 ?        Ssl  16:08   0:00 /usr/lib/x86_64-linux-gnu/xfce4/notifyd/xfce4-notifyd
+kali        1371  0.0  3.1 605188 62604 ?        Sl   16:08   0:01 /usr/bin/python3 /usr/bin/blueman-applet
+kali        1381  0.0  2.0 828208 41800 ?        Sl   16:08   0:00 xfce4-screensaver
+kali        1405  0.0  0.4 531256  9768 ?        Sl   16:08   0:00 xiccd
+kali        1411  0.0  2.2  74752 45020 ?        S    16:08   0:00 /usr/bin/python3 /usr/share/system-config-printer/applet.py
+kali        1412  0.0  2.2 1127944 44596 ?       Sl   16:08   0:00 nm-applet
+colord      1420  0.0  0.7 317776 16008 ?        Ssl  16:08   0:00 /usr/libexec/colord
+kali        1429  0.0  0.0  12576  1920 ?        Ssl  16:08   0:00 xcape -e Super_L Control_L Escape
+kali        1430  0.0  0.1   6192  3528 ?        S    16:08   0:00 xautoresize
+kali        1438  0.0  0.4 316504  8380 ?        Sl   16:08   0:00 /usr/libexec/geoclue-2.0/demos/agent
+kali        1456  0.0  0.9 270840 19912 ?        Sl   16:08   0:00 /usr/libexec/polkit-mate-authentication-agent-1
+kali        1461  0.0  1.3 416292 27108 ?        Sl   16:08   0:00 xfce4-power-manager
+kali        1549  0.0  0.5 391376 11580 ?        Ssl  16:08   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+root        1579  0.0  0.7 479416 14656 ?        Ssl  16:08   0:00 /usr/libexec/udisks2/udisksd
+kali        1595  0.4  3.7 668652 75556 ?        Rl   16:08   0:07 /usr/bin/qterminal
+kali        1641  0.0  0.3 309648  7484 ?        Ssl  16:08   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+kali        1650  0.0  0.3 310624  7948 ?        Ssl  16:08   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+kali        1664  0.0  0.3 309560  7232 ?        Ssl  16:08   0:00 /usr/libexec/gvfs-goa-volume-monitor
+kali        1669  0.0  0.4 392028  9368 ?        Ssl  16:08   0:00 /usr/libexec/gvfs-afc-volume-monitor
+kali        1684  0.0  0.4 536232 10048 ?        Sl   16:08   0:00 /usr/libexec/gvfsd-trash --spawner :1.18 /org/gtk/gvfs/exec_spaw/0
+kali        1694  0.0  1.0 484884 20608 ?        Ssl  16:08   0:00 /usr/libexec/xdg-desktop-portal
+kali        1710  0.0  0.3 309316  7036 ?        Ssl  16:08   0:00 /usr/libexec/xdg-permission-store
+kali        1733  0.0  0.3 540404  7508 ?        Ssl  16:08   0:00 /usr/libexec/xdg-document-portal
+root        1739  0.0  0.0   2596  1980 ?        Ss   16:08   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+kali        1748  0.0  1.0 485284 21124 ?        Ssl  16:08   0:00 /usr/libexec/xdg-desktop-portal-gtk
+kali        1757  0.1  0.3  13936  7716 pts/0    Ss   16:08   0:02 /usr/bin/zsh
+kali        1814  0.0  1.0 382944 21080 ?        Ssl  16:08   0:00 /usr/libexec/bluetooth/obexd
+kali        4426  0.0  2.0  46812 40660 pts/0    Tl   16:14   0:00 vim scrips.sh
+root       11516  0.0  0.0      0     0 ?        I    16:29   0:00 [kworker/0:1-events]
+root       13969  0.0  0.2  10368  5120 ?        S    16:34   0:00 systemd-userwork: waiting...
+root       13978  0.0  0.0      0     0 ?        I    16:34   0:00 [kworker/0:0-ata_sff]
+root       13995  0.0  0.0      0     0 ?        I    16:34   0:00 [kworker/0:3]
+root       14118  0.0  0.2  10368  5636 ?        S    16:34   0:00 systemd-userwork: waiting...
+root       14171  0.0  0.2  10368  5740 ?        S    16:34   0:00 systemd-userwork: waiting...
+kali       15644  0.0  0.1   7228  3768 pts/0    S+   16:37   0:00 /bin/bash ./script.sh
+kali       15655  0.0  0.2   9728  4504 pts/0    R+   16:37   0:00 ps aux
