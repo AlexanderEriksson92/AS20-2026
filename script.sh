@@ -29,4 +29,4 @@ echo "Routingtabell: "
 ip route
 echo""
 echo -e "${BLUE}[+] AKTIVA PROCESSER ${RESET}"
-ps aux --sort=%cpu | head -n12
+ps aux --sort=-%cpu | head -n12
