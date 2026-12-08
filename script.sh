@@ -1,4 +1,5 @@
 #!/bin/bash
+exec > >(tee outdata.txt)
 BLUE='\033[0;34m'
 RESET='\033[0m'
 clear
