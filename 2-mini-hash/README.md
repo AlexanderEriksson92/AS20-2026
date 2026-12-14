@@ -22,3 +22,16 @@ Generate the hashes:
 Run Hashcat against the hashes using a 10-digit mask:
 
 ./crack-hash.sh my_passwords.txt '?d?d?d?d?d?d?d?d?d?d'
+
+<div align="center">
+
+<pre>
+    PASSWORDS CRACKED ⚡ IN UNDER 2 MINUTES! TRY HARDER NEXT TIME! ⚡
+</pre>
+
+</div
+>
+
+### Screenshot of result
+![Pwned](pwned.png)
+
