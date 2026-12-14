@@ -26,13 +26,7 @@ Run Hashcat against the hashes using a 10-digit mask:
 <div align="center">
 
 <pre>
-    _    _ _   _  ___    _   _           _               ____                _            _ _ 
-   / \  | | | / |/ _ \  | | | | __ _ ___| |__   ___  ___ / ___|_ __ __ _  ___| | _____  __| | |
-  / _ \ | | | | | | | | | |_| |/ _` / __| '_ \ / _ \/ __| |   | '__/ _` |/ __| |/ / _ \/ _` | |
- / ___ \| | | | | |_| | |  _  | (_| \__ \ | | |  __/\__ \ |___| | | (_| | (__|   <  __/ (_| |_|
-/_/   \_\_|_| |_|\___/  |_| |_|\__,_|___/_| |_|\___||___/\____|_|  \__,_|\___|_|\_\___|\__,_(_)
-
-      ⚡ IN UNDER 2 MINUTES! TRY HARDER NEXT TIME! ⚡
+    PASSWORDS CRACKED ⚡ IN UNDER 2 MINUTES! TRY HARDER NEXT TIME! ⚡
 </pre>
 
 </div>
