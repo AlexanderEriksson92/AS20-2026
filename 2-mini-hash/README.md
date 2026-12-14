@@ -31,5 +31,7 @@ Run Hashcat against the hashes using a 10-digit mask:
 
 </div
 >
+
+### Screenshot of result
 ![Pwned](pwned.png)
 
