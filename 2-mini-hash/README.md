@@ -29,6 +29,7 @@ Run Hashcat against the hashes using a 10-digit mask:
     PASSWORDS CRACKED ⚡ IN UNDER 2 MINUTES! TRY HARDER NEXT TIME! ⚡
 </pre>
 
-</div>
+</div
+>
 ![Pwned](pwned.png)
 
