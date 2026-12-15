@@ -18,4 +18,4 @@ Run the PowerShell script:
 
 ## Screenshot
 
-dump.png
+![dump.png](dump.png)
