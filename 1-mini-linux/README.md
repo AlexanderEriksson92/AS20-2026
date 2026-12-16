@@ -13,3 +13,7 @@ chmod +x script.sh
 
 ## Skärmdump
 ![Systeminfo](dump.png)
+
+## Bonus 1 - LinPEAS
+- **SUID:** Hittar filer med SUID-biten aktiverad. Källa: `suid.sh`.
+- **Capabilities:** Hittar filer med tilldelade capabilities. Källa: `linpeas.sh`.

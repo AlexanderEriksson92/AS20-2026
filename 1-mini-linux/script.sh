@@ -40,4 +40,15 @@ ip route
 echo""
 echo -e "${BLUE}[+] AKTIVA PROCESSER ${RESET}"
 ps aux --sort=-%cpu | head -n12
-
+echo ""
+echo -e "${BLUE}[+] SÄKERHETSKONTROLLER ${RESET}"
+echo ""
+# Källa: LinPEAS - suid.sh.
+# Kontrollerar filer med SUID aktiverat.
+echo "SUID-filer:"
+find / -perm -4000 -type f ! -path "/dev/*" 2>/dev/null
+echo ""
+# Källa: LinPEAS - linpeas.sh.
+# Kontrollerar vilka filer som har tilldelats Linux capabilities.
+echo "File capabilities:"
+getcap -r / 2>/dev/null
