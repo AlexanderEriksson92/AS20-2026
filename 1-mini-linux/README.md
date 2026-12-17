@@ -17,3 +17,6 @@ chmod +x script.sh
 ## Bonus 1 - LinPEAS
 - **SUID:** Hittar filer med SUID-biten aktiverad. Källa: `suid.sh`.
 - **Capabilities:** Hittar filer med tilldelade capabilities. Källa: `linpeas.sh`.
+
+## Bonus 2 - Github commit verification
+Git konfigurerat för att signera commits med en SSH-nyckel.
