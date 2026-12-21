@@ -1,0 +1,1 @@
+kali:$y$j9T$J1h00MSPC7xg6WwrLszcv/$guCOA4xDBR0g3qL6iVEdq2U28pP9bc.8olzV0qsrQeB:1000:1000::/home/kali:/usr/bin/zsh

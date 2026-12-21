@@ -23,6 +23,24 @@ Run Hashcat against the hashes using a 10-digit mask:
 
 ./crack-hash.sh my_passwords.txt '?d?d?d?d?d?d?d?d?d?d'
 
+## Bonus 1 – SSM-PIN2
+
+- `ssm-pin2.py` – Brute-forces a six-digit PIN using MD5 and SHA-1.
+- Flag: `cratectf{hashi_bashi_pumpkin_juice}`
+
+## Bonus 2 – Yescrypt
+
+- `yescrypt-cracker.sh` – Bash script that extracts yescrypt hashes from a shadow file, uses the RockYou wordlist and runs John the Ripper.
+- `kali-hash.txt` – Contains the extracted yescrypt hash for the Kali user.
+- John the Ripper successfully recovered the password using the RockYou wordlist.
+
+### Usage
+
+Run the script against a shadow file:
+
+```bash
+./yescrypt-cracker.sh kali-hash.txt
+
 <div align="center">
 
 <pre>
