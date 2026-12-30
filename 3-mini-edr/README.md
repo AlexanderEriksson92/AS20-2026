@@ -59,3 +59,21 @@ The script validates the hash format, queries the VirusTotal API and displays th
 It handles HTTP status codes 200, 404, 401 and 429.
 
 The API key is stored in an environment variable and is not included in the source code.
+
+---
+
+## Bonus 2 – ClamAV CI and branch ruleset
+
+The GitHub Actions workflow `.github/workflows/malware-scan.yml` runs ClamAV on `push` and `pull_request` to `main`. It installs `clamav` and `clamav-daemon`, updates signatures with `freshclam`, and scans the repository with:
+
+```bash
+clamscan -r -i . --exclude-dir='^\.git$'
+```
+
+### Branch ruleset
+
+The repository ruleset `Protect main` is active on the default branch. It requires changes to go through a pull request, blocks deletion and non-fast-forward pushes, and requires the `ClamAV Scan` status check to pass.
+
+### Verification
+
+PR #2 (`Add EICAR test file`) failed the `ClamAV Scan` check while the EICAR test file was present. After the file was removed, the check passed and the PR was merged into `main`.
